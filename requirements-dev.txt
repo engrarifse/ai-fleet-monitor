@@ -1,0 +1,5 @@
+-r requirements.txt
+aiosmtpd>=1.4
+hypothesis>=6.170
+pytest>=9
+schemathesis>=4.36,<5

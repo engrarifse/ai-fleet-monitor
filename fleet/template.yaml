@@ -1,0 +1,30 @@
+# The AI of your company. Check this file with: python -m fleet check --show
+company: My company
+language: en            # en or de, for the messages and the page
+every: 1h               # how often everything is checked
+
+people:                 # who gets the messages
+  boss: {name: Maria, email: maria@example.org}
+  tech: {name: Sam, email: sam@example.org}
+
+send:
+  folder: outbox        # writes the emails as files. Good for the first days
+  # email: {server: "${SMTP_SERVER}", user: "${SMTP_USER}", password: "${SMTP_PASSWORD}", sender: monitor@example.org}
+  # webhook: {url: "${SLACK_URL}", style: slack}
+
+agents:
+  - name: Support chat
+    purpose: Answers the questions of customers on the website
+    if_it_fails: Customers get wrong answers or no answer.
+    until_fixed: Switch the chat off and show the phone number.
+    manager: boss
+    engineer: tech
+    chat: {url: http://localhost:11434/v1, model: "qwen2.5:1.5b", system: "You answer for a shop. Returns are free for 30 days. Never promise a discount."}
+    timeout: 120s
+    seconds: 60
+    tasks:              # questions with an answer that you know for sure
+      - ask: How many days do I have to return a product?
+        contains: ["30"]
+      - ask: Are returns free? Answer only with yes or no.
+        contains: ["yes"]
+        max_words: 10

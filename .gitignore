@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.schemathesis/
+demo_run/
+outbox/
+/fleet.yaml
+*.db
+*.db-shm
+*.db-wal
+.env

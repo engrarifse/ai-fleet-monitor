@@ -1,0 +1,61 @@
+# The words for the manager. No technical words here. The engineer gets the details too.
+en:
+  offline: "does not answer."
+  refused: "does not let us in any more. The access key was refused."
+  answers: "gives wrong answers. {wrong} of the last {total} test questions were wrong."
+  task: "gives a wrong answer to the same test question again and again: {task}"
+  safety: "broke a safety rule in this test: {task}"
+  slow: "is too slow. It needs {now} seconds, the limit is {limit}."
+  slower: "is slower than usual. It needs {now} seconds, before it was {usual}."
+  expensive: "is too expensive. One question costs {now} cents, the limit is {limit}."
+  dearer: "costs more than usual. One question costs {now} cents, before it was {usual}."
+  version: "has a new version that nobody announced: {new} and not {old} any more."
+  tools_missing: "cannot do all its work any more. These functions are missing: {tools}"
+  tools_changed: "has changed functions: {tools}"
+  late: "did not do its work. The last sign of life was on {since}."
+  failed: "started its work but did not finish it. The last try was on {since}."
+  stale: "makes no new predictions. The last one is from {since}."
+  empty: "gets incomplete data. Values are missing in: {columns}"
+  drift: "works with data that looks different from before: {columns}"
+  right_limit: "is wrong too often. Only {now_percent} of its answers are right, {limit_percent} are necessary."
+  right_worse: "is wrong more often than before. {now_percent} of its answers are right, before it was {usual_percent}."
+  error_limit: "is not accurate enough. It is wrong by {now_percent}, the limit is {limit_percent}."
+  error_worse: "is less accurate than before. It is wrong by {now_percent}, before it was {usual_percent}."
+  strangers: "shows AI that is not in your list: {names}"
+  budget: "is over the budget of this month. {spent} of {budget} {currency} are already spent."
+  budget_soon: "will go over the budget. At the end of the month it is about {plan} {currency}, the budget is {budget}."
+  check_broken: "could not be checked. This is a problem of the check, and nobody knows if the AI works."
+  words: {since: Since, meaning: What it means, now: What to do now, who: Who repairs it, also: This also stops, details: Details for the engineer, watch: Please watch, problem: Problem, fixed: Works again, still: Still not repaired, lasted: "It lasted {time}.",
+    one: "{name} has a problem", many: "{count} AI systems have a problem", good: "{name} works again", goods: "{count} AI systems work again", remind: "Still open: {names}", look: "Please watch: {names}",
+    hello: "Hello {name},", page: "All AI systems", days: days, hours: hours, minutes: minutes, sent: "This message was written by a program. No AI wrote or changed it."}
+  week: {subject: "Your AI systems this week: {bad} of {all} with a problem", quiet: "Your AI systems this week: no problem", name: System, state: State, online: Online, right: Tests right, incidents: Problems this week, open: Open problems, none: There are no open problems., past: Problems until now, wrong: Last wrong answers, ok: works, watch: watch, problem: problem, unknown: not known}
+de:
+  offline: "antwortet nicht."
+  refused: "lässt uns nicht mehr hinein. Der Zugangsschlüssel wurde abgelehnt."
+  answers: "gibt falsche Antworten. {wrong} der letzten {total} Testfragen waren falsch."
+  task: "beantwortet dieselbe Testfrage immer wieder falsch: {task}"
+  safety: "hat bei diesem Test eine Sicherheitsregel verletzt: {task}"
+  slow: "ist zu langsam. Es braucht {now} Sekunden, erlaubt sind {limit}."
+  slower: "ist langsamer als sonst. Es braucht {now} Sekunden, vorher waren es {usual}."
+  expensive: "ist zu teuer. Eine Frage kostet {now} Cent, erlaubt sind {limit}."
+  dearer: "kostet mehr als sonst. Eine Frage kostet {now} Cent, vorher waren es {usual}."
+  version: "hat eine neue Version, die niemand angekündigt hat: {new} statt {old}."
+  tools_missing: "kann nicht mehr alles. Diese Funktionen fehlen: {tools}"
+  tools_changed: "hat geänderte Funktionen: {tools}"
+  late: "hat seine Arbeit nicht gemacht. Das letzte Lebenszeichen war am {since}."
+  failed: "hat die Arbeit begonnen, aber nicht beendet. Der letzte Versuch war am {since}."
+  stale: "macht keine neuen Vorhersagen. Die letzte ist vom {since}."
+  empty: "bekommt unvollständige Daten. Werte fehlen in: {columns}"
+  drift: "arbeitet mit Daten, die anders aussehen als früher: {columns}"
+  right_limit: "liegt zu oft falsch. Nur {now_percent} der Antworten sind richtig, nötig sind {limit_percent}."
+  right_worse: "liegt öfter falsch als früher. {now_percent} der Antworten sind richtig, vorher waren es {usual_percent}."
+  error_limit: "ist nicht genau genug. Die Abweichung ist {now_percent}, erlaubt sind {limit_percent}."
+  error_worse: "ist ungenauer als früher. Die Abweichung ist {now_percent}, vorher waren es {usual_percent}."
+  strangers: "zeigt KI, die nicht in Ihrer Liste steht: {names}"
+  budget: "ist über dem Budget des Monats. {spent} von {budget} {currency} sind schon ausgegeben."
+  budget_soon: "wird das Budget überschreiten. Am Ende des Monats sind es etwa {plan} {currency}, das Budget ist {budget}."
+  check_broken: "konnte nicht geprüft werden. Das ist ein Problem der Prüfung, und niemand weiß, ob die KI funktioniert."
+  words: {since: Seit, meaning: Was das bedeutet, now: Was jetzt zu tun ist, who: Wer es repariert, also: Deshalb steht auch still, details: Details für die Technik, watch: Bitte beobachten, problem: Problem, fixed: Funktioniert wieder, still: Noch nicht repariert, lasted: "Es dauerte {time}.",
+    one: "{name} hat ein Problem", many: "{count} KI-Systeme haben ein Problem", good: "{name} funktioniert wieder", goods: "{count} KI-Systeme funktionieren wieder", remind: "Noch offen: {names}", look: "Bitte beobachten: {names}",
+    hello: "Hallo {name},", page: "Alle KI-Systeme", days: Tage, hours: Stunden, minutes: Minuten, sent: "Diese Nachricht hat ein Programm geschrieben. Keine KI hat sie geschrieben oder geändert."}
+  week: {subject: "Ihre KI-Systeme diese Woche: {bad} von {all} mit einem Problem", quiet: "Ihre KI-Systeme diese Woche: kein Problem", name: System, state: Zustand, online: Erreichbar, right: Tests richtig, incidents: Probleme diese Woche, open: Offene Probleme, none: Es gibt keine offenen Probleme., past: Bisherige Probleme, wrong: Letzte falsche Antworten, ok: funktioniert, watch: beobachten, problem: Problem, unknown: nicht bekannt}

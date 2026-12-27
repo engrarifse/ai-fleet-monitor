@@ -1,0 +1,6 @@
+.git
+.venv
+demo_run
+.env
+data
+*.db

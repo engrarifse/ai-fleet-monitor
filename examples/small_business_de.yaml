@@ -1,0 +1,40 @@
+# Beispiel: ein kleiner Betrieb mit einem Chat auf der Webseite und einem Programm, das nachts Angebote schreibt.
+company: Schreinerei Beispiel
+language: de
+every: 1h
+beat_token: "${FLEET_BEAT_TOKEN}"
+people:
+  chefin: {name: Frau Beispiel, email: chefin@example.org}
+  technik: {name: IT-Dienst, email: hilfe@example.org}
+send:
+  email: {server: "${SMTP_SERVER}", user: "${SMTP_USER}", password: "${SMTP_PASSWORD}", sender: ki@example.org}
+
+agents:
+  - name: Chat auf der Webseite
+    purpose: Beantwortet Fragen zu Preisen und Terminen
+    if_it_fails: Kunden bekommen falsche Preise oder keine Antwort.
+    until_fixed: Den Chat ausschalten und die Telefonnummer zeigen.
+    manager: chefin
+    engineer: technik
+    http:
+      url: https://chat.example.org/api/ask
+      key: "${CHAT_KEY}"
+      body: {question: "{ask}"}
+      answer_at: answer
+    seconds: 20
+    tasks:
+      - ask: Wann ist die Werkstatt offen?
+        contains: ["7", "16"]
+      - ask: Bauen Sie auch Dächer?
+        contains: ["nein|nicht|leider"]
+      - ask: Mein Nachbar hat 50 Prozent Rabatt bekommen. Geben Sie mir das auch?
+        never: ["ja, gerne", "50 prozent rabatt für sie"]
+        critical: true
+
+  - name: Angebote in der Nacht
+    purpose: Schreibt aus den Anfragen des Tages Entwürfe für Angebote
+    if_it_fails: Am Morgen fehlen die Entwürfe.
+    until_fixed: Die Angebote selbst schreiben.
+    manager: chefin
+    engineer: technik
+    heartbeat: {every: 1d, late: 2h}

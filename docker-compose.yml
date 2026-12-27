@@ -1,0 +1,8 @@
+# Put your fleet.yaml into the folder data and your secrets into the file .env, then: docker compose up -d
+services:
+  monitor:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["./data:/data"]
